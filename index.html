@@ -26,221 +26,73 @@
             .stack td[data-label]::before { content: attr(data-label); flex: 0 0 7em; font-weight: 600; color: #4b5563; }
             .stack.news th { padding-bottom: 4px; }
         }
+        .text-goldd { color: #8A6D2F; }
+        .flow { display: grid; gap: 28px; list-style: none; padding: 0; margin: 0; }
+        .flow li { position: relative; background: #fff; border-radius: 8px; border-bottom: 3px solid #C5A059; padding: 18px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+        .flow li:not(:last-child)::after { content: "\25BC"; position: absolute; left: 50%; bottom: -26px; transform: translateX(-50%); color: #8A6D2F; font-size: 14px; }
+        @media (min-width: 900px) {
+            .flow-3 { grid-template-columns: repeat(3, 1fr); }
+            .flow-4 { grid-template-columns: repeat(4, 1fr); }
+            .flow li:not(:last-child)::after { content: "\25B6"; left: auto; bottom: auto; right: -21px; top: 50%; transform: translateY(-50%); }
+        }
+        body { overflow-wrap: anywhere; }
+        header h1, header p { word-break: auto-phrase; }
     </style>
     <!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-VLNGC34TPB"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-VLNGC34TPB');</script>
 </head>
 <body class="bg-gray-50 text-gray-800 font-sans leading-relaxed tracking-wide">
-
-    <!-- Header / Hero Section -->
-    <header class="bg-navy text-white py-20 px-6 shadow-md">
-        <div class="max-w-4xl mx-auto text-center">
-            <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-wider">株式会社蔵人</h1>
-            <p class="text-xl md:text-2xl text-gold mb-8 font-light">Kurodo Inc.</p>
-            <p class="text-lg md:text-xl font-medium mb-2">Custom-made &nbsp;|&nbsp; Low-cost</p>
-            <p class="text-base md:text-lg opacity-90">生成AIで、中小企業の業務の仕組みを新しく</p>
-        </div>
-    </header>
-
-    <!-- 目次 -->
-    <nav class="bg-white border-b border-gray-200 shadow-sm" aria-label="目次">
-        <div class="max-w-5xl mx-auto px-6 py-3 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-medium text-navy">
-            <a class="hover:underline" href="#hayawakari">早わかり</a>
-            <a class="hover:underline" href="#service">事業内容</a>
-            <a class="hover:underline" href="#hikaku">進め方の比較</a>
-            <a class="hover:underline" href="#faq">よくあるご質問</a>
-            <a class="hover:underline" href="#news">お知らせ</a>
-            <a class="hover:underline" href="#company">会社概要</a>
-            <a class="hover:underline" href="#contact">お問い合わせ</a>
-        </div>
-    </nav>
-
-    <main class="max-w-5xl mx-auto px-6 py-12 space-y-16">
-
-        <!-- 早わかり -->
-        <section id="hayawakari">
-            <div class="text-center mb-8">
-                <h2 class="text-2xl font-bold text-navy mb-2">3分でわかる株式会社蔵人</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">At a glance</p>
-            </div>
-            <div class="grid md:grid-cols-2 gap-6">
-                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
-                    <h3 class="font-bold text-lg mb-3 text-navy">何をする会社か</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">生成AIを活用し、中小企業の業務の仕組みを、お客さまの今の環境に合わせて新しくする会社です。</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
-                    <h3 class="font-bold text-lg mb-3 text-navy">何を解くのか</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">中小企業が業務の仕組みを新しくしようとするとき、専用システムの開発費が大きな負担になります。当社は、専用システムを新規に開発せず、お客さまが今お使いの環境の上で動く仕組みを設計・実装します。</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
-                    <h3 class="font-bold text-lg mb-3 text-navy">何を提供するのか</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">経営数値の可視化・管理、事業計画・経営改善計画の作成支援、複数資料の突合検証と取引先マスタの名寄せの三つです。</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
-                    <h3 class="font-bold text-lg mb-3 text-navy">どう進めるのか</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">現状のヒアリングから、要件の設計、試作版のご確認、本番導入と運用手順のお渡しまで、四つの段階で進めます。</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 創業理念 -->
-        <section id="concept">
-            <div class="text-center mb-8">
-                <h2 class="text-2xl font-bold text-navy mb-2">創業理念</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">Concept</p>
-            </div>
-            <div class="bg-white p-8 rounded-lg shadow-sm border-t-4 border-gold">
+<header class="bg-navy text-white px-6 py-12 md:py-16 shadow-md">
+<div class="max-w-5xl mx-auto grid md:grid-cols-5 gap-10 items-center">
+<div class="md:col-span-3">
+<p class="text-lg font-bold tracking-wider">株式会社蔵人 <span class="text-gold font-light text-sm ml-2">Kurodo Inc.</span></p>
+<h1 class="text-3xl md:text-4xl font-bold leading-snug mt-5 mb-5">会社の数字と書類の仕事を、<br>今お使いの環境のままで、新しく。</h1>
+<p class="text-base leading-loose opacity-90 mb-5">株式会社蔵人は、生成AI（文章や表を読み書きできるAI）を使い、中小企業の業務の仕組みを会社ごとに作る会社です。専用システムを新しく開発せず、お客さまが今お使いの環境の上で動く形を設計します。</p>
+<p class="inline-block border border-gold text-gold text-xs rounded px-3 py-2 mb-6">2026年8月設立。第1期（2027年7月まで）は、試作と土台づくりの段階です。</p>
+<div class="flex flex-wrap gap-3">
+<a href="https://www.mku-consulting.com/contact/" class="inline-block bg-gold text-navy font-bold px-6 py-3 rounded shadow hover:opacity-90">お問い合わせ</a>
+<a href="#service" class="inline-block border border-white px-6 py-3 rounded hover:bg-white hover:bg-opacity-10">事業の中身を見る</a>
+</div></div>
+<div class="md:col-span-2"><div class="bg-white text-navy rounded-xl p-5 shadow-lg"><p class="text-xs font-bold text-goldd text-center mb-3">蔵人がめざす形</p><div class="bg-gray-100 rounded-lg px-4 py-3 text-center"><p class="font-bold text-sm">今お使いのファイル・資料</p><p class="text-xs mt-1">表計算の表、請求や入金の記録など</p></div><p class="text-center text-goldd leading-none py-1" aria-hidden="true">&#9660;</p><div class="bg-navy text-white rounded-lg px-4 py-3 text-center"><p class="font-bold text-sm">蔵人が作る仕組み</p><p class="text-xs mt-1">生成AIを使い、会社ごとに設計</p></div><p class="text-center text-goldd leading-none py-1" aria-hidden="true">&#9660;</p><div class="bg-gray-100 rounded-lg px-4 py-3 text-center"><p class="font-bold text-sm">社長が判断できる材料</p><p class="text-xs mt-1">業績・資金繰り・計画が見える</p></div><p class="text-xs text-gray-600 text-center mt-3">オーダーメイドでありながら省コスト</p></div></div>
+</div></header>
+<nav class="bg-white border-b border-gray-200 shadow-sm" aria-label="目次"><div class="max-w-5xl mx-auto px-6 py-3 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-navy"><a class="hover:underline" href="#hayawakari">はじめての方へ</a><a class="hover:underline" href="#service">事業内容</a><a class="hover:underline" href="#steps">進め方</a><a class="hover:underline" href="#why">つくった理由</a><a class="hover:underline" href="#angel">エンジェル税制</a><a class="hover:underline" href="#company">会社概要</a><a class="hover:underline" href="#faq">よくあるご質問</a><a class="hover:underline" href="#contact">お問い合わせ</a></div></nav>
+<main class="max-w-5xl mx-auto px-5 md:px-6 py-12 space-y-16">
+<section id="hayawakari" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">At a glance</p><h2 class="text-2xl md:text-3xl font-bold text-navy">3分でわかる株式会社蔵人</h2></div>
+<p class="text-gray-700 mb-6">中小企業の社長と、数字や書類を担当する方のための会社です。次のような場面を解くことをねらいにしています。</p><div class="grid md:grid-cols-2 gap-6"><div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold"><p class="text-sm text-gray-700 leading-relaxed"><span class="font-bold text-navy block mb-2">仕組みを新しくしたいが、開発費が重い</span>専用システムを新しく開発せず、今お使いの環境の上で動く形を設計します。</p></div><div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold"><p class="text-sm text-gray-700 leading-relaxed"><span class="font-bold text-navy block mb-2">毎月の数字をまとめるのに手間がかかる</span>今の表計算ファイルや業務データを活かし、業績と資金繰りを見える形にします。</p></div><div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold"><p class="text-sm text-gray-700 leading-relaxed"><span class="font-bold text-navy block mb-2">提出する計画書の数字と文章をそろえたい</span>金融機関提出用や補助金申請用の計画書を、数字と文章が食い違わない形に組み立てます。</p></div><div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold"><p class="text-sm text-gray-700 leading-relaxed"><span class="font-bold text-navy block mb-2">資料によって取引先の名前がばらばら</span>請求・入金・受発注などの資料を照らし合わせ、名前のばらつきをそろえます。</p></div></div>
+</section>
+<section id="concept" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">Concept</p><h2 class="text-2xl md:text-3xl font-bold text-navy">創業理念</h2></div>
+<div class="bg-white p-8 rounded-lg shadow-sm border-t-4 border-gold">
                 <p class="text-gray-700 leading-loose text-justify">
                     中小企業が業務の仕組みを新しくしようとするとき、専用システムの開発費が大きな負担になります。当社は、生成AIを活用し、お客さまの今の環境に合わせた仕組みを、オーダーメイドでありながら省コストで実現するために設立されました。業務の仕組みを“いろはの、い”から一緒に組み立てます。
                 </p>
             </div>
-        </section>
-
-        <!-- 事業内容 -->
-        <section id="service">
-            <div class="text-center mb-8">
-                <h2 class="text-2xl font-bold text-navy mb-2">事業内容</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">Service</p>
+</section>
+<section id="service" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">Service</p><h2 class="text-2xl md:text-3xl font-bold text-navy">事業内容</h2></div>
+<p class="text-gray-700 mb-6">三つの仕組みの試作と、その共通の土台づくりに取り組んでいます。外部の中小企業への提供は、第2期（2027年8月から）以降の予定です。</p><div class="grid md:grid-cols-3 gap-6"><div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-gold"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#9A7A38" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="mb-3"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg><h3 class="font-bold text-lg mb-3 text-navy">経営数値の可視化・管理</h3><p class="text-sm text-gray-700 mb-3">お金の動きを早めにつかむための仕組みです。</p><ul class="list-disc pl-5 text-sm text-gray-700 space-y-1 leading-relaxed"><li>月次の試算表をもとに業績を表示</li><li>資金繰り表・日繰り表の作成</li><li>お金が足りなくなりそうな時期の早めの把握</li></ul></div><div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-gold"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#9A7A38" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="mb-3"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg><h3 class="font-bold text-lg mb-3 text-navy">事業計画・経営改善計画の作成支援</h3><p class="text-sm text-gray-700 mb-3">数字の計画と文章の説明を、一つの筋にそろえます。</p><ul class="list-disc pl-5 text-sm text-gray-700 space-y-1 leading-relaxed"><li>数値計画の組み立て</li><li>行動計画（いつ・何をするか）の整理</li><li>補助金や税制の優遇の要件の確認</li></ul></div><div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-gold"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#9A7A38" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="mb-3"><path d="M4 5h7v6H4zM13 13h7v6h-7zM11 8h5v5M13 16H8v-5"/></svg><h3 class="font-bold text-lg mb-3 text-navy">資料の照らし合わせと取引先名の整理</h3><p class="text-sm text-gray-700 mb-3">複数の資料を突き合わせて確かめます。</p><ul class="list-disc pl-5 text-sm text-gray-700 space-y-1 leading-relaxed"><li>請求・入金・受発注などの照らし合わせ</li><li>数字の食い違いの確認</li><li>表記のばらつく取引先名の整理・統合</li></ul></div></div>
+</section>
+<section id="plan" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">Roadmap</p><h2 class="text-2xl md:text-3xl font-bold text-navy">これからの歩み（予定）</h2></div>
+<ol class="flow flow-3"><li><p class="text-xs text-goldd font-bold mb-2">第1期｜2026年8月〜2027年7月</p><p class="font-bold text-navy mb-2">試作と土台づくり</p><p class="text-sm text-gray-700 leading-relaxed">三つの仕組みの試作品と、共通の土台を作ります。</p></li><li><p class="text-xs text-goldd font-bold mb-2">第2期以降｜予定</p><p class="font-bold text-navy mb-2">外部の中小企業へ提供</p><p class="text-sm text-gray-700 leading-relaxed">でき上がった試作をもとに、外の会社への提供を始める計画です。</p></li><li><p class="text-xs text-goldd font-bold mb-2">その先｜予定</p><p class="font-bold text-navy mb-2">精度と安定性を高める</p><p class="text-sm text-gray-700 leading-relaxed">動かす環境を整え、担い手を増やしていく計画です。</p></li></ol><p class="text-xs text-gray-600 mt-4">予定は計画であり、状況により変わることがあります。</p>
+</section>
+<section id="steps" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">Process</p><h2 class="text-2xl md:text-3xl font-bold text-navy">進め方の流れ</h2></div>
+<ol class="flow flow-4"><li><p class="text-xs text-goldd font-bold mb-2">STEP 1</p><p class="font-bold text-navy mb-2">お話と資料の確認</p><p class="text-sm text-gray-700 leading-relaxed">困っている仕事をうかがい、今お使いのファイルやデータを見せていただきます。</p></li><li><p class="text-xs text-goldd font-bold mb-2">STEP 2</p><p class="font-bold text-navy mb-2">要件の設計</p><p class="text-sm text-gray-700 leading-relaxed">仕組みに任せる所と、人が判断する所の線を決めます。</p></li><li><p class="text-xs text-goldd font-bold mb-2">STEP 3</p><p class="font-bold text-navy mb-2">試作版のご確認</p><p class="text-sm text-gray-700 leading-relaxed">試しに作った物を実際に見ていただき、直す点を洗い出します。</p></li><li><p class="text-xs text-goldd font-bold mb-2">STEP 4</p><p class="font-bold text-navy mb-2">本番導入</p><p class="text-sm text-gray-700 leading-relaxed">使い方の手順をお渡しします。</p></li></ol>
+</section>
+<section id="hikaku" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">Comparison</p><h2 class="text-2xl md:text-3xl font-bold text-navy">専用システムの開発との違い</h2></div>
+<div class="bg-white rounded-lg shadow-sm overflow-hidden"><table class="stack w-full text-left border-collapse text-sm"><thead><tr class="bg-navy text-white"><th class="py-3 px-4 font-semibold">項目</th><th class="py-3 px-4 font-semibold">専用システムを新しく開発する場合</th><th class="py-3 px-4 font-semibold">当社の進め方</th></tr></thead><tbody><tr class="border-b border-gray-100"><th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">土台</th><td data-label="専用システムを新しく開発する場合" class="py-3 px-4">新しいシステムを開発する</td><td data-label="当社の進め方" class="py-3 px-4">お客さまが今お使いの環境の上で動く仕組みを設計する</td></tr><tr class="border-b border-gray-100"><th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">費用</th><td data-label="専用システムを新しく開発する場合" class="py-3 px-4">開発費が大きな負担になる</td><td data-label="当社の進め方" class="py-3 px-4">生成AIを活用し、オーダーメイドでありながら費用を抑える</td></tr></tbody></table></div>
+</section>
+<aside class="bg-navy text-white rounded-lg p-8 text-center"><p class="text-xl font-bold mb-3">業務の仕組みのことで、お困りごとはありませんか</p><p class="text-sm mb-6 opacity-90">今の仕事の進め方をうかがうところから始めます。</p><a href="https://www.mku-consulting.com/contact/" class="inline-block bg-gold text-navy font-bold px-8 py-3 rounded shadow hover:opacity-90">お問い合わせフォーム</a><p class="text-xs mt-3 opacity-75">株式会社MKUコンサルティングのホームページが開きます。</p></aside>
+<section id="why" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">Why</p><h2 class="text-2xl md:text-3xl font-bold text-navy">なぜ、エンジェル税制認定企業をつくったのか</h2></div>
+<div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-gold mb-6"><p class="mb-4"><span class="text-xl font-bold text-navy">勧める以上、自分でやる。</span></p><p class="text-gray-700 leading-loose mb-4">取締役の北島誠士は、株式会社MKUコンサルティングの代表として、オーナー経営者の皆様に多角化とグループ経営をお勧めしています。その立場で自らも事業会社の経営に携わり、会社を作り、運営し、行政の確認を受けるまでの実務を、自分の手で確かめています。</p><p class="text-gray-700 leading-loose">当社の研究開発の主題は「大きなシステム投資をしなくても、中小企業が新しい業務の仕組みを使えるようにする」ことです。業務の効率化と経営の立て直しに取りかかる敷居を下げたい、という考えで設立しました。</p></div><ol class="flow flow-3"><li><p class="text-xs text-goldd font-bold mb-2">考え方 1</p><p class="font-bold text-navy mb-2">強みを切り出して会社にする</p><p class="text-sm text-gray-700 leading-relaxed">自社の強みを、一つの会社という形にします。</p></li><li><p class="text-xs text-goldd font-bold mb-2">考え方 2</p><p class="font-bold text-navy mb-2">任せる人が育つ場にする</p><p class="text-sm text-gray-700 leading-relaxed">事業を任せる人が株式を持って育つ場としても考えられます。</p></li><li><p class="text-xs text-goldd font-bold mb-2">考え方 3</p><p class="font-bold text-navy mb-2">行政の確認を受ける</p><p class="text-sm text-gray-700 leading-relaxed">制度の説明だけで終わらせず、要件を整えて確認を受けるところまで、実際にやります。</p></li></ol><p class="text-xs text-gray-600 mt-4">ここでいう「エンジェル税制認定企業」は、北島がコンサルティングで使っている呼び名です。当社が受けているのは、都道府県知事の「事前確認書」の交付です。</p>
+</section>
+<section id="angel" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">Angel Tax Incentive</p><h2 class="text-2xl md:text-3xl font-bold text-navy">エンジェル税制の事前確認</h2></div>
+<div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-gold mb-8"><p class="text-gray-700 leading-loose">当社は、大阪府知事より、エンジェル税制の「優遇措置A」と「プレシード・シード特例」の事前確認書の交付を受けています（交付日：2026年11月30日）。事前確認制度は、会社がエンジェル税制の対象かどうかについて、都道府県の確認を受けられる制度です。</p><p class="text-sm text-gray-700 mt-3">エンジェル税制は、創業まもない会社への個人の出資を、税の面から後押しする国の制度です。制度の内容は <a class="underline" href="https://www.meti.go.jp/policy/newbusiness/angeltax/index.html" target="_blank" rel="noopener">経済産業省「エンジェル税制」</a> のページをご覧ください。</p></div><div class="overflow-x-auto bg-white rounded-lg shadow-sm mb-8">
+                <table class="stack w-full text-left border-collapse text-sm"><thead><tr class="bg-navy text-white"><th class="py-3 px-4 font-semibold">措置</th><th class="py-3 px-4 font-semibold">確認書番号</th><th class="py-3 px-4 font-semibold">確認申請日</th><th class="py-3 px-4 font-semibold">交付日</th><th class="py-3 px-4 font-semibold">交付者</th></tr></thead><tbody><tr><td data-label="措置" class="py-3 px-4">優遇措置A／プレシード・シード特例</td><td data-label="確認書番号" class="py-3 px-4">国ス第1483号</td><td data-label="確認申請日" class="py-3 px-4">2026年10月21日</td><td data-label="交付日" class="py-3 px-4">2026年11月30日</td><td data-label="交付者" class="py-3 px-4">大阪府知事</td></tr></tbody></table>
             </div>
-            <div class="grid md:grid-cols-3 gap-6">
-                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <div class="text-gold text-3xl font-bold mb-4">01</div>
-                    <h3 class="font-bold text-lg mb-3 text-navy">経営数値の可視化・管理</h3>
-                    <p class="text-sm text-gray-600">既存の表計算ファイルや業務データをそのまま活かし、月次の業績・資金繰りを自動で集計・表示する仕組みを構築します。</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <div class="text-gold text-3xl font-bold mb-4">02</div>
-                    <h3 class="font-bold text-lg mb-3 text-navy">事業計画・経営改善計画の<br>作成支援</h3>
-                    <p class="text-sm text-gray-600">金融機関提出用および補助金申請用の計画書について、数値計画と定性面の記述を一貫した形で組み立てます。</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <div class="text-gold text-3xl font-bold mb-4">03</div>
-                    <h3 class="font-bold text-lg mb-3 text-navy">複数資料の突合検証・<br>取引先マスタの名寄せ</h3>
-                    <p class="text-sm text-gray-600">請求・入金・受発注など複数の資料を突き合わせ、表記ゆれのある取引先名を整理・統合します。</p>
-                </div>
+            <figure class="bg-white p-4 rounded-lg shadow-sm mb-8"><a href="kakuninsho_20261130.jpg" target="_blank" rel="noopener"><img src="kakuninsho_20261130.jpg" alt="大阪府知事の事前確認書（国ス第1483号・2026年11月30日）の上部" class="w-full h-auto"></a><figcaption class="text-xs text-gray-600 mt-2 text-center">事前確認書の上部（代表者の氏名は伏せて掲載しています）。画像を押すと大きく表示します。</figcaption></figure><div class="grid md:grid-cols-2 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-lg shadow-sm"><h3 class="font-bold text-lg mb-3 text-navy">優遇措置A</h3><p class="text-sm text-gray-600 leading-relaxed">株式を取得した年に、出資額から2,000円を引いた額を、その年の総所得金額から控除できる措置です。控除には上限があります。控除した分は、株式を売るときの取得価額から差し引かれます（課税の繰り延べ）。</p></div>
+                <div class="bg-white p-6 rounded-lg shadow-sm"><h3 class="font-bold text-lg mb-3 text-navy">プレシード・シード特例</h3><p class="text-sm text-gray-600 leading-relaxed">一定の要件を満たす設立初期の会社の株式を取得した年に、出資額を、その年の株式の譲渡益から控除できる特例です。上限や保有期間などの条件があります。</p></div>
             </div>
-        </section>
-
-        <!-- 提供の考え方について -->
-        <section class="bg-gray-100 -mx-6 px-6 py-12">
-            <div class="max-w-5xl mx-auto">
-                <div class="text-center mb-8">
-                    <h2 class="text-2xl font-bold text-navy mb-2">提供の考え方について</h2>
-                    <p class="text-sm text-gold uppercase tracking-widest">About our approach</p>
-                </div>
-                <div class="bg-white p-8 rounded-lg shadow-sm mb-10">
-                    <ul class="list-disc list-inside text-gray-700 space-y-3">
-                        <li>専用システムを新規に開発せず、お客さまが今お使いの環境の上で動く仕組みを設計・実装します。</li>
-                        <li>生成AIを活用することで、オーダーメイドでありながら費用を抑えます。導入後は運用手順をお渡しし、以後の改修にも対応します。</li>
-                    </ul>
-                </div>
-
-                <!-- Steps -->
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-                    <div class="bg-white p-4 rounded shadow-sm border-b-2 border-gold">
-                        <p class="text-xs text-gold font-bold mb-2">STEP 1</p>
-                        <p class="text-sm font-medium">現状のヒアリングと<br>ファイル・データの確認</p>
-                    </div>
-                    <div class="bg-white p-4 rounded shadow-sm border-b-2 border-gold">
-                        <p class="text-xs text-gold font-bold mb-2">STEP 2</p>
-                        <p class="text-sm font-medium">要件の設計<br><span class="text-xs text-gray-500">(自動化の範囲の線引き)</span></p>
-                    </div>
-                    <div class="bg-white p-4 rounded shadow-sm border-b-2 border-gold">
-                        <p class="text-xs text-gold font-bold mb-2">STEP 3</p>
-                        <p class="text-sm font-medium">試作版の作成と<br>ご確認</p>
-                    </div>
-                    <div class="bg-white p-4 rounded shadow-sm border-b-2 border-gold">
-                        <p class="text-xs text-gold font-bold mb-2">STEP 4</p>
-                        <p class="text-sm font-medium">本番導入・運用手順の<br>お渡し・改修対応</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 進め方の比較 -->
-        <section id="hikaku">
-            <div class="text-center mb-8">
-                <h2 class="text-2xl font-bold text-navy mb-2">進め方の比較</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">Comparison</p>
-            </div>
-            <div class="bg-white rounded-lg shadow-sm overflow-x-auto">
-                <table class="w-full text-left border-collapse text-sm">
-                    <thead>
-                        <tr class="bg-navy text-white">
-                            <th class="py-3 px-4 font-semibold w-1/5"></th>
-                            <th class="py-3 px-4 font-semibold">専用システムを新しく開発する場合</th>
-                            <th class="py-3 px-4 font-semibold">当社の進め方</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="border-b border-gray-100">
-                            <th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">土台</th>
-                            <td class="py-3 px-4">新しいシステムを開発する</td>
-                            <td class="py-3 px-4">お客さまが今お使いの環境の上で動く仕組みを設計・実装する</td>
-                        </tr>
-                        <tr class="border-b border-gray-100">
-                            <th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">費用</th>
-                            <td class="py-3 px-4">開発費が大きな負担になる</td>
-                            <td class="py-3 px-4">生成AIを活用し、オーダーメイドでありながら費用を抑える</td>
-                        </tr>
-                        <tr class="border-b border-gray-100">
-                            <th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">今あるファイル</th>
-                            <td class="py-3 px-4">―</td>
-                            <td class="py-3 px-4">既存の表計算ファイルや業務データをそのまま活かす</td>
-                        </tr>
-                        <tr>
-                            <th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">導入の後</th>
-                            <td class="py-3 px-4">―</td>
-                            <td class="py-3 px-4">運用手順をお渡しし、以後の改修にも対応する</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-
-        <!-- よくあるご質問 -->
-        <section id="faq">
-            <div class="text-center mb-8">
-                <h2 class="text-2xl font-bold text-navy mb-2">よくあるご質問</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">FAQ</p>
-            </div>
-            <div class="bg-white p-8 rounded-lg shadow-sm space-y-6">
-                <div>
-                    <h3 class="font-bold text-base mb-2 text-navy">事業の内容について</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">経営数値の可視化・管理、事業計画・経営改善計画の作成支援、複数資料の突合検証と取引先マスタの名寄せを行っています。</p>
-                </div>
-                <div>
-                    <h3 class="font-bold text-base mb-2 text-navy">今使っている表計算ファイルについて</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">既存の表計算ファイルや業務データを、そのまま活かします。月次の業績・資金繰りを自動で集計・表示する仕組みを構築します。</p>
-                </div>
-                <div>
-                    <h3 class="font-bold text-base mb-2 text-navy">計画書の作成支援について</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">金融機関提出用および補助金申請用の計画書について、数値計画と定性面の記述を一貫した形で組み立てます。</p>
-                </div>
-                <div>
-                    <h3 class="font-bold text-base mb-2 text-navy">資料の突合検証と名寄せについて</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">請求・入金・受発注など複数の資料を突き合わせ、表記ゆれのある取引先名を整理・統合します。</p>
-                </div>
-                <div>
-                    <h3 class="font-bold text-base mb-2 text-navy">費用の考え方について</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">専用システムを新規に開発せず、生成AIを活用することで、オーダーメイドでありながら費用を抑えます。</p>
-                </div>
-                <div>
-                    <h3 class="font-bold text-base mb-2 text-navy">進め方について</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">現状のヒアリングとファイル・データの確認、要件の設計、試作版の作成とご確認、本番導入と運用手順のお渡しの、四つの段階で進めます。</p>
-                </div>
-                <div>
-                    <h3 class="font-bold text-base mb-2 text-navy">導入した後について</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">運用手順をお渡しし、以後の改修にも対応します。</p>
-                </div>
-                <div>
-                    <h3 class="font-bold text-base mb-2 text-navy">ご相談の窓口について</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">ページの下の<a class="underline" href="#contact">お問い合わせフォーム</a>、または<a class="underline" href="#company">会社概要</a>に記載のお電話・メールでお寄せください。</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- お知らせ -->
-        <section id="news">
+            <div class="bg-gray-100 p-6 rounded-lg mb-8"><h3 class="font-bold text-lg mb-2 text-navy text-center">エンジェル税制の仕組みと当社の位置</h3><p class="text-sm text-gray-700 text-center mb-5">登場するのは「会社」「都道府県」「出資する個人」「税務署」の四者です。</p><ol class="flow flow-4"><li><p class="text-xs text-goldd font-bold mb-2">STEP 1・当社が受けた確認</p><p class="font-bold text-navy mb-2">事前確認</p><p class="text-sm text-gray-700 leading-relaxed">会社が申請し、都道府県が要件を確かめて確認書を出します。</p></li><li><p class="text-xs text-goldd font-bold mb-2">STEP 2</p><p class="font-bold text-navy mb-2">株式の払込み</p><p class="text-sm text-gray-700 leading-relaxed">個人が会社の株式を取得します。この日に、個人と会社の双方が要件を満たしている必要があります。</p></li><li><p class="text-xs text-goldd font-bold mb-2">STEP 3</p><p class="font-bold text-navy mb-2">払込後の確認申請</p><p class="text-sm text-gray-700 leading-relaxed">会社が申請し、都道府県が改めて確認書を出します。</p></li><li><p class="text-xs text-goldd font-bold mb-2">STEP 4</p><p class="font-bold text-navy mb-2">確定申告</p><p class="text-sm text-gray-700 leading-relaxed">出資した個人が、確認書などを添えて税務署に申告します。</p></li></ol><p class="text-xs text-gray-600 mt-5 text-center">詳しくは <a class="underline" href="https://www.meti.go.jp/policy/newbusiness/angeltax/investment.html" target="_blank" rel="noopener">経済産業省「エンジェル投資に対する措置」</a> をご覧ください。</p></div><div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold"><h3 class="font-bold text-base mb-3 text-navy">ご留意いただきたいこと</h3><ul class="list-disc pl-5 text-sm text-gray-700 space-y-1 leading-relaxed"><li>本ページは、当社と事業の内容をお知らせするためのものです。株式の取得の勧誘を目的とするものではございません。</li><li>事前確認は、行政が投資の利益や税制の適用を保証するものではございません。</li><li>税制上の優遇を受けるには、払込みの日に、個人と企業の要件を満たしていること、および払込後の確認を受けることが必要です。払込みの日に要件を満たさない場合は、優遇を受けられないことがあります。</li><li>出資する方の側にも要件があります（会社の主な株主の同族グループに当たる方は、優遇を受けられないなど）。一つの出資で使える措置は、どれか一つです。</li><li>制度の内容は改正されることがあります。最新の内容は、経済産業省および大阪府のご案内をご確認ください。</li></ul></div>
+</section>
+<section id="news">
             <div class="text-center mb-8">
                 <h2 class="text-2xl font-bold text-navy mb-2">お知らせ</h2>
                 <p class="text-sm text-gold uppercase tracking-widest">News</p>
@@ -276,127 +128,58 @@
                 </table>
             </div>
         </section>
-
-        <!-- 経営に携わる者 -->
-        <section id="management">
-            <div class="text-center mb-8">
-                <h2 class="text-2xl font-bold text-navy mb-2">経営に携わる者</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">Management</p>
-            </div>
-            <div class="bg-white p-8 rounded-lg shadow-sm">
-                <p class="font-bold text-lg text-navy mb-3">取締役　北島 誠士 <span class="text-sm font-normal text-gray-500">(中小企業診断士)</span></p>
-                <p class="text-gray-700 leading-loose text-justify mb-4">株式会社MKUコンサルティング 代表取締役。上場・非上場のグループ企業で代表や役員を務め、中小企業の事業再生と財務改善を支援してきました。</p>
-                <p class="text-sm">&#x25b6; <a class="underline" href="https://www.mku-consulting.com/profile/">北島誠士のプロフィール（MKUコンサルティングのサイト）</a></p>
-            </div>
-        </section>
-
-        <!-- 会社概要 -->
-        <section id="company">
-            <div class="text-center mb-8">
-                <h2 class="text-2xl font-bold text-navy mb-2">会社概要</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">Company Profile</p>
-            </div>
-            <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+<section id="management" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">Management</p><h2 class="text-2xl md:text-3xl font-bold text-navy">経営に携わる者</h2></div>
+<div class="bg-white p-6 rounded-lg shadow-sm "><div class="grid md:grid-cols-3 gap-6 items-start"><img src="kitajima_20261231.jpg" alt="取締役 北島誠士" width="800" height="439" class="rounded w-full h-auto"><div class="md:col-span-2"><p class="font-bold text-lg text-navy mb-3">取締役　北島 誠士 <span class="text-sm font-normal text-gray-600">(中小企業診断士)</span></p><p class="text-sm text-gray-700 leading-loose mb-4">埼玉の町工場の家に育ち、2000年に家業の倒産を経験しました。32歳で事業部長となり、上場・非上場のグループ企業で代表や役員を務め、中小企業の事業再生と財務改善を支援してきました。株式会社MKUコンサルティング 代表取締役。</p><p class="text-sm text-gray-700 leading-loose mb-4">中小企業の経営改善計画・事業計画づくりと資金繰りの改善を支援してきた経験をもとに、当社では仕組みの要件の設計と試作を担当しています。</p><dl class="text-sm text-gray-700 space-y-2 mb-4"><div><dt class="font-bold text-navy">資格など</dt><dd>中小企業診断士／経営革新等認定支援機関／M&amp;A支援機関／事業承継士</dd></div><div><dt class="font-bold text-navy">学歴・教育</dt><dd>慶應義塾大学商学部 卒業／兵庫県立大学大学院経営研究科 修了（経営管理修士・MBA）／兵庫県立大学大学院 非常勤講師</dd></div></dl><p class="text-sm">&#x25b6; <a class="underline" href="https://www.mku-consulting.com/profile/">北島誠士のプロフィール（MKUコンサルティングのサイト）</a></p></div></div></div>
+</section>
+<section id="company" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">Company Profile</p><h2 class="text-2xl md:text-3xl font-bold text-navy">会社概要</h2></div>
+<div class="bg-white rounded-lg shadow-sm overflow-hidden">
                 <table class="w-full text-left border-collapse">
                     <tbody>
                         <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700 w-1/3">商号</th>
-                            <td class="py-4 px-6">株式会社蔵人</td>
+                            <th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700 w-1/3">商号</th>
+                            <td class="py-4 px-4 md:px-6">株式会社蔵人</td>
                         </tr>
                         <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">法人番号</th>
-                            <td class="py-4 px-6">7120001288558</td>
+                            <th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700">法人番号</th>
+                            <td class="py-4 px-4 md:px-6">7120001288558</td>
                         </tr>
                         <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">本店所在地</th>
-                            <td class="py-4 px-6">〒536-0005<br>大阪府大阪市城東区中央二丁目10番8号</td>
+                            <th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700">本店所在地</th>
+                            <td class="py-4 px-4 md:px-6">〒536-0005<br>大阪府大阪市城東区中央二丁目10番8号</td>
                         </tr>
                         <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">取締役</th>
-                            <td class="py-4 px-6">北島 誠士 <span class="text-sm text-gray-500">(中小企業診断士)</span></td>
+                            <th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700">取締役</th>
+                            <td class="py-4 px-4 md:px-6">北島 誠士 <span class="text-sm text-gray-500">(中小企業診断士)</span></td>
                         </tr>
                         <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">設立</th>
-                            <td class="py-4 px-6">2026年8月10日</td>
+                            <th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700">設立</th>
+                            <td class="py-4 px-4 md:px-6">2026年8月10日</td>
                         </tr>
                         <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">資本金</th>
-                            <td class="py-4 px-6">5,530,000円</td>
+                            <th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700">資本金</th>
+                            <td class="py-4 px-4 md:px-6">5,530,000円</td>
                         </tr>
-<tr class="border-t border-gray-100"><th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">事業目的（登記）</th><td class="py-4 px-6"><ol class="list-decimal list-inside space-y-1 text-sm"><li>生成AIを活用した、事業者向け業務システム及び管理の仕組みの企画、設計、開発、実装並びに運用支援</li><li>経営数値の可視化・管理、資金繰り管理及び業務効率化に係るツールの提供</li><li>経営改善計画その他の数値計画の策定支援及び関連資料の作成支援</li><li>補助金・助成金及び税制優遇制度に係る要件判定並びに申請書類の作成支援</li><li>取引先情報の名寄せ・統合その他のデータ整備及び分析に関する業務</li><li>中小企業の経営に関するコンサルティング</li><li>前各号に附帯又は関連する一切の事業</li></ol></td></tr>
-<tr class="border-t border-gray-100"><th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">公告の方法</th><td class="py-4 px-6">電子公告（当ホームページに掲載します）</td></tr>
+<tr class="border-t border-gray-100"><th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700">事業目的（登記）</th><td class="py-4 px-4 md:px-6"><ol class="list-decimal list-inside space-y-1 text-sm"><li>生成AIを活用した、事業者向け業務システム及び管理の仕組みの企画、設計、開発、実装並びに運用支援</li><li>経営数値の可視化・管理、資金繰り管理及び業務効率化に係るツールの提供</li><li>経営改善計画その他の数値計画の策定支援及び関連資料の作成支援</li><li>補助金・助成金及び税制優遇制度に係る要件判定並びに申請書類の作成支援</li><li>取引先情報の名寄せ・統合その他のデータ整備及び分析に関する業務</li><li>中小企業の経営に関するコンサルティング</li><li>前各号に附帯又は関連する一切の事業</li></ol></td></tr>
+<tr class="border-t border-gray-100"><th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700">公告の方法</th><td class="py-4 px-4 md:px-6">電子公告（当ホームページに掲載します）</td></tr>
                         <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">TEL</th>
-                            <td class="py-4 px-6"><a class="underline" href="tel:+81674101681">06-7410-1681</a></td>
+                            <th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700">TEL</th>
+                            <td class="py-4 px-4 md:px-6"><a class="underline" href="tel:+81674101681">06-7410-1681</a></td>
                         </tr>
                         <tr>
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">MAIL</th>
-                            <td class="py-4 px-6"><a class="underline" href="mailto:kurodo@mku-consulting.com">kurodo@mku-consulting.com</a></td>
+                            <th class="py-4 px-4 md:px-6 align-top bg-gray-50 font-semibold text-gray-700">MAIL</th>
+                            <td class="py-4 px-4 md:px-6"><a class="underline" href="mailto:kurodo@mku-consulting.com">kurodo@mku-consulting.com</a></td>
                         </tr>
                     </tbody>
                 </table>
             </div>
-        </section>
-
-        <!-- エンジェル税制の事前確認 -->
-        <section id="angel">
-            <div class="text-center mb-8">
-                <h2 class="text-2xl font-bold text-navy mb-2">エンジェル税制の事前確認</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">Angel Tax Incentive</p>
-            </div>
-            <div class="bg-white p-8 rounded-lg shadow-sm border-t-4 border-gold mb-8">
-                <p class="text-gray-700 leading-loose text-justify">
-                    当社は、大阪府知事より、エンジェル税制の「優遇措置A」と「プレシード・シード特例」の事前確認書の交付を受けています（交付日：2026年11月30日）。事前確認制度は、会社がエンジェル税制の対象かどうかについて、都道府県の確認を受けられる制度です。
-                </p>
-                <p class="text-xs text-gray-500 mt-4">
-                    制度の内容は <a class="underline" href="https://www.meti.go.jp/policy/newbusiness/angeltax/index.html" target="_blank" rel="noopener">経済産業省「エンジェル税制」</a> のページをご覧ください。
-                </p>
-            </div>
-            <div class="overflow-x-auto bg-white rounded-lg shadow-sm mb-8">
-                <table class="stack w-full text-left border-collapse text-sm"><thead><tr class="bg-navy text-white"><th class="py-3 px-4 font-semibold">措置</th><th class="py-3 px-4 font-semibold">確認書番号</th><th class="py-3 px-4 font-semibold">確認申請日</th><th class="py-3 px-4 font-semibold">交付日</th><th class="py-3 px-4 font-semibold">交付者</th></tr></thead><tbody><tr><td data-label="措置" class="py-3 px-4">優遇措置A／プレシード・シード特例</td><td data-label="確認書番号" class="py-3 px-4">国ス第1483号</td><td data-label="確認申請日" class="py-3 px-4">2026年10月21日</td><td data-label="交付日" class="py-3 px-4">2026年11月30日</td><td data-label="交付者" class="py-3 px-4">大阪府知事</td></tr></tbody></table>
-            </div>
-            <div class="grid md:grid-cols-2 gap-6 mb-8">
-                <div class="bg-white p-6 rounded-lg shadow-sm"><h3 class="font-bold text-lg mb-3 text-navy">優遇措置A</h3><p class="text-sm text-gray-600 leading-relaxed">株式を取得した年に、出資額から2,000円を引いた額を、その年の総所得金額から控除できる措置です。控除には上限があります。控除した分は、株式を売るときの取得価額から差し引かれます（課税の繰り延べ）。</p></div>
-                <div class="bg-white p-6 rounded-lg shadow-sm"><h3 class="font-bold text-lg mb-3 text-navy">プレシード・シード特例</h3><p class="text-sm text-gray-600 leading-relaxed">一定の要件を満たす設立初期の会社の株式を取得した年に、出資額を、その年の株式の譲渡益から控除できる特例です。上限や保有期間などの条件があります。</p></div>
-            </div>
-            <div class="bg-gray-100 p-6 rounded-lg mb-8">
-                <h3 class="font-bold text-lg mb-4 text-navy text-center">エンジェル税制の手続の流れ</h3>
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-                    <div class="bg-white p-4 rounded shadow-sm border-b-2 border-gold"><p class="text-xs text-gold font-bold mb-2">STEP 1</p><p class="text-sm font-medium">事前確認<br><span class="text-xs text-gray-500">(都道府県から確認書の交付)</span></p></div>
-                    <div class="bg-white p-4 rounded shadow-sm border-b-2 border-gold"><p class="text-xs text-gold font-bold mb-2">STEP 2</p><p class="text-sm font-medium">株式の払込み<br><span class="text-xs text-gray-500">(個人投資家が取得)</span></p></div>
-                    <div class="bg-white p-4 rounded shadow-sm border-b-2 border-gold"><p class="text-xs text-gold font-bold mb-2">STEP 3</p><p class="text-sm font-medium">払込後の確認申請<br><span class="text-xs text-gray-500">(都道府県から確認書の交付)</span></p></div>
-                    <div class="bg-white p-4 rounded shadow-sm border-b-2 border-gold"><p class="text-xs text-gold font-bold mb-2">STEP 4</p><p class="text-sm font-medium">確定申告<br><span class="text-xs text-gray-500">(投資家が確認書を税務署へ提出)</span></p></div>
-                </div>
-                <p class="text-xs text-gray-500 mt-4 text-center">詳しくは <a class="underline" href="https://www.meti.go.jp/policy/newbusiness/angeltax/investment.html" target="_blank" rel="noopener">経済産業省「エンジェル投資に対する措置」</a> をご覧ください。</p>
-            </div>
-            <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
-                <h3 class="font-bold text-base mb-3 text-navy">ご留意いただきたいこと</h3>
-                <ul class="list-disc list-inside text-sm text-gray-600 space-y-2 leading-relaxed">
-                    <li>本ページは、当社と事業の内容をお知らせするためのものです。株式の取得の勧誘を目的とするものではございません。</li>
-                    <li>事前確認は、行政が投資の利益や税制の適用を保証するものではございません。</li>
-                    <li>税制上の優遇を受けるには、払込みの日に、個人と企業の要件を満たしていること、および払込後の確認を受けることが必要です。払込みの日に要件を満たさない場合は、優遇を受けられないことがあります。</li>
-                    <li>制度の内容は改正されることがあります。最新の内容は、経済産業省および大阪府のご案内をご確認ください。</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- お問い合わせ -->
-        <section id="contact" class="text-center">
-            <div class="mb-6">
-                <h2 class="text-2xl font-bold text-navy mb-2">お問い合わせ</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">Contact</p>
-            </div>
-            <p class="text-gray-700 mb-6">ご相談・お問い合わせは、下のお問い合わせフォーム、または会社概要に記載のお電話・メールでお寄せください。</p>
-            <a href="https://www.mku-consulting.com/contact/" class="inline-block bg-navy text-white font-semibold px-10 py-4 rounded shadow hover:opacity-90">お問い合わせフォーム</a>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-navy text-white text-center py-6 mt-12">
-        <p class="text-sm tracking-widest mb-1">KURODO</p>
-        <p class="text-xs text-gray-400">&copy; Kurodo Inc. All rights Reserved</p>
-    </footer>
+</section>
+<section id="faq" class=""><div class="text-center mb-8"><p class="text-xs text-goldd font-bold uppercase tracking-widest mb-1">FAQ</p><h2 class="text-2xl md:text-3xl font-bold text-navy">よくあるご質問</h2></div>
+<div class="bg-white rounded-lg shadow-sm divide-y divide-gray-100"><div class="p-6"><h3 class="font-bold text-base mb-2 text-navy">Q. 今すぐ使えるサービスですか。</h3><p class="text-sm text-gray-700 leading-relaxed">当社は2026年8月に設立した会社で、第1期は試作と土台づくりの段階です。外部の中小企業への提供は第2期（2027年8月から）以降の予定です。ご相談はお問い合わせフォームから承ります。</p></div><div class="p-6"><h3 class="font-bold text-base mb-2 text-navy">Q. 生成AIとは何ですか。</h3><p class="text-sm text-gray-700 leading-relaxed">指示に応じて、文章や表などを読み書きできるAIのことです。当社はこれを、お客さまの業務に合わせた仕組みを作るために使います。</p></div><div class="p-6"><h3 class="font-bold text-base mb-2 text-navy">Q. 今使っている表計算ファイルは使えなくなりますか。</h3><p class="text-sm text-gray-700 leading-relaxed">既存の表計算ファイルや業務データを、そのまま活かす形で設計します。</p></div><div class="p-6"><h3 class="font-bold text-base mb-2 text-navy">Q. AIが経営の判断をするのですか。</h3><p class="text-sm text-gray-700 leading-relaxed">仕組みに任せる所と人が判断する所を、設計の段階で分けます。経営の判断は社長がなさるものです。</p></div><div class="p-6"><h3 class="font-bold text-base mb-2 text-navy">Q. 相談の前に何を用意すればよいですか。</h3><p class="text-sm text-gray-700 leading-relaxed">毎月ご覧になっている資料や、今お使いのファイルがあれば、お話が具体的になります。</p></div><div class="p-6"><h3 class="font-bold text-base mb-2 text-navy">Q. エンジェル税制の確認を受けていると、何が保証されますか。</h3><p class="text-sm text-gray-700 leading-relaxed">投資の利益や税制の適用を保証するものではありません。事前確認は、会社が要件を満たしているかについて都道府県の確認を受ける制度です。</p></div></div>
+</section>
+<section id="contact"><aside class="bg-navy text-white rounded-lg p-8 text-center"><p class="text-xl font-bold mb-3">お問い合わせ</p><p class="text-sm mb-6 opacity-90">ご相談・お問い合わせは、下のフォーム、または会社概要に記載のお電話・メールでお寄せください。</p><a href="https://www.mku-consulting.com/contact/" class="inline-block bg-gold text-navy font-bold px-8 py-3 rounded shadow hover:opacity-90">お問い合わせフォーム</a><p class="text-xs mt-3 opacity-75">株式会社MKUコンサルティングのホームページが開きます。</p></aside>
+</section>
+</main>
+<footer class="bg-navy text-white text-center py-8 mt-12 px-6"><p class="mb-3 text-sm"><a class="underline" href="https://www.mku-consulting.com/contact/">お問い合わせ</a>　/　<a class="underline" href="https://www.mku-consulting.com/">MKUコンサルティング</a></p><p class="text-sm tracking-widest mb-1">KURODO</p><p class="text-xs text-gray-400">&copy; Kurodo Inc. All rights Reserved</p></footer>
 
 </body>
 </html>
